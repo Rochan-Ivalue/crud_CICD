@@ -19,7 +19,6 @@ let tasks: Task[] = [
 
 // READ all tasks
 export async function GET() {
-  const debugToken: number = "oops";
   return NextResponse.json({ tasks }, { status: 200 });
 }
 
