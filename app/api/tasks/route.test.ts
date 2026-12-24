@@ -23,7 +23,7 @@ describe('/api/tasks CRUD', () => {
             body: JSON.stringify({ title: 'Write CI tests' }),
         });
         const goodRes = await POST(goodReq);
-        expect(goodRes.status).toBe(500);
+        expect(goodRes.status).toBe(201);
         const data = await goodRes.json();
         expect(data.task.title).toBe('Write CI tests');
         expect(data.task.completed).toBe(false);
